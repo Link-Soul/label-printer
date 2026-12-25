@@ -285,6 +285,4 @@ label-print/
 - 项目代码：[MIT License](LICENSE)
 - 内置字体：SIL Open Font License 1.1，详见 [FONTS.md](backend/src/main/resources/fonts/FONTS.md)
 
-## 🙏 致谢
 
-本项目抽取重构自脚手架中的面单打印模块（原作者：Link），保留并打磨了拖拽设计器与 PDF 引擎的核心思路；在此向原作者与开源社区致谢。
