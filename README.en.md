@@ -13,7 +13,7 @@
 ![License](https://img.shields.io/badge/License-MIT-blue)
 ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
-[⚡ Quick Start](#-quick-start-in-30-seconds) · [Key Features](#-key-features) · [Documentation](#-documentation) · [Use Cases](#-use-cases)
+[📸 Screenshots](#-screenshots) · [Key Features](#-key-features) · [⚡ Quick Start](#-quick-start-in-30-seconds) · [Documentation](#-documentation) · [Use Cases](#-use-cases)
 
 ---
 
@@ -28,6 +28,31 @@ No browser plug-ins, no printer drivers, no Chrome / wkhtmltopdf / Office / exte
 
 > You are not just "calling a print API" — you are using a **PDF layout engine purpose-built for shipping labels**.
 > A demo template and demo orders are bundled: **see real results within 30 seconds**.
+
+---
+
+## 📸 Screenshots
+
+### 🎨 Visual Drag-and-Drop Designer
+
+![Visual drag-and-drop designer](docs/images/designer.jpg)
+
+<p align="center"><sub>Rulers, grid, and millimeter-level positioning for text, fixed text, barcodes, and images; edit live in the right-hand property panel — what you see is what you print</sub></p>
+
+### 📄 Batch PDF Output
+
+<table>
+  <tr>
+    <td align="center" width="65%">
+      <img src="docs/images/pdf-preview.jpg" alt="Multi-page shipping label PDF generated in one batch" />
+      <br/><sub>168 label pages generated in a single PDF and previewed/printed directly (page 60 shown: real CODE128 barcode and image element)</sub>
+    </td>
+    <td align="center" width="35%">
+      <img src="docs/images/pdf-properties.png" alt="PDF properties: 168 pages, 100×150mm" width="300" />
+      <br/><sub>PDF ≈ 313KB, 168 pages, 100×150mm portrait</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -81,9 +106,14 @@ For intuition: a 100×150mm label with a Chinese title, multi-line address, amou
 (Label PDF generation completed: total pages=576, elapsed: 476ms, cached fonts=2, cached images=1)
 ```
 
+![Label PDF generation log: 168 pages in 269ms](docs/images/log-image.png)
+
+<p align="center"><sub>Actual runtime log: 168 label pages generated in one batch in 269ms (2 fonts and 1 image cached)</sub></p>
+
 | Scenario | Result |
 | --- | --- |
 | **Batch of 576 label pages** (2 fonts and 1 image cached and reused across the document) | **476ms total — ~0.83ms/page** |
+| **Batch of 168 label pages** (2 fonts and 1 image cached and reused across the document) | **269ms total — ~1.6ms/page** |
 | 3-page demo template | PDF ≈ **24.9 KB** |
 | 2-page template with image, rotated fixed text, and barcode | PDF generation ≈ **139ms** |
 

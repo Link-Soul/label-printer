@@ -13,7 +13,7 @@
 ![License](https://img.shields.io/badge/License-MIT-blue)
 ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
-[⚡ 30 秒跑起来](#-30-秒跑起来) · [核心特色](#-核心特色) · [文档目录](#-文档) · [适用场景](#-适用场景)
+[📸 界面预览](#-界面预览) · [核心特色](#-核心特色) · [⚡ 30 秒跑起来](#-30-秒跑起来) · [文档目录](#-文档) · [适用场景](#-适用场景)
 
 ---
 
@@ -28,6 +28,31 @@
 
 > 你不是在“调用一个打印接口”，而是在用一套**面向面单场景的 PDF 排版引擎**。
 > 项目内置演示模板和演示订单，**30 秒就能跑起来看到效果**。
+
+---
+
+## 📸 界面预览
+
+### 🎨 可视化拖拽设计器
+
+![可视化拖拽设计器](docs/images/designer.jpg)
+
+<p align="center"><sub>标尺网格 + 毫米级坐标，文本 / 固定文字 / 条码 / 图片自由排版；右侧属性面板实时编辑，所见即所得</sub></p>
+
+### 📄 批量生成 PDF 效果
+
+<table>
+  <tr>
+    <td align="center" width="65%">
+      <img src="docs/images/pdf-preview.jpg" alt="批量生成的多页面单 PDF" />
+      <br/><sub>168 页面单单次生成，一个 PDF 直接预览/打印（图示第 60 页：真实 CODE128 条码与图片元素）</sub>
+    </td>
+    <td align="center" width="35%">
+      <img src="docs/images/pdf-properties.png" alt="PDF 文档属性：168 页，100×150mm" width="300" />
+      <br/><sub>PDF 约 313KB，共 168 页，页面 100×150mm 纵向</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -80,9 +105,14 @@
 面单PDF生成完成, 总页数=576, 耗时: 476ms, 缓存字体数=2, 缓存图片数=1
 ```
 
+![168 页面单 PDF 生成日志：耗时 269ms](docs/images/log-image.png)
+
+<p align="center"><sub>实际运行日志：168 页面单单次生成耗时 269ms（缓存字体 2 种、图片 1 张）</sub></p>
+
 | 场景 | 结果 |
 | --- | --- |
 | **批量生成 576 页面单**（2 种字体、1 张图片在整份文档内缓存复用） | **总耗时 476ms，约 0.83ms/页** |
+| **批量生成 168 页面单**（2 种字体、1 张图片在整份文档内缓存复用） | **总耗时 269ms，约 1.6ms/页** |
 | 3 页演示模板 | PDF 约 **24.9 KB** |
 | 2 页含图片元素、旋转固定文字和条码的模板 | PDF 生成耗时约 **139ms** |
 
@@ -284,5 +314,3 @@ label-print/
 
 - 项目代码：[MIT License](LICENSE)
 - 内置字体：SIL Open Font License 1.1，详见 [FONTS.md](backend/src/main/resources/fonts/FONTS.md)
-
-
